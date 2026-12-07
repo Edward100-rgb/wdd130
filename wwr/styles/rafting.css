@@ -15,7 +15,13 @@
 
 body {
     font-family: var(--body-font);
-    color: var(--accent1-color)
+    color: var(--accent1-color);
+    background-image: url("../images/photo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
     
 }
 
@@ -43,8 +49,9 @@ header nav a{
     text-decoration: none;
 }
 main{
-    max-width: 500px;
+    max-width: 1000px;
     margin: 0 auto;
+    padding: 15px;
 }
 .main-img{
 float: right;
